@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs><style>
+text{font-family:Arial,sans-serif;fill:#172554}.h{font-size:27px;font-weight:bold}.sub{font-size:15px;fill:#475569}.box{stroke:#334155;stroke-width:2;rx:12}.n{font-size:16px;font-weight:bold;text-anchor:middle}.d{font-size:12px;text-anchor:middle;fill:#334155}.e{stroke:#475569;stroke-width:2;fill:none;marker-end:url(#a)}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#475569"/></marker></defs>
+<rect width="1400" height="900" fill="white"/><text x="700" y="42" class="h" text-anchor="middle">Diagrama de Componentes UML — Sistema de Delivery</text><text x="700" y="70" class="sub" text-anchor="middle">Escopo: realização e acompanhamento de um pedido | Modelo acadêmico didático</text>
+<g>
+<rect x="40" y="130" width="210" height="85" fill="#fff7ed" class="box"/><text x="145" y="165" class="n">Aplicativo Cliente</text><text x="145" y="188" class="d">Consulta • Pedido • Status</text>
+<rect x="330" y="130" width="200" height="85" fill="#eff6ff" class="box"/><text x="430" y="165" class="n">Load Balancer</text><text x="430" y="188" class="d">Distribuição de tráfego</text>
+<rect x="620" y="130" width="210" height="85" fill="#eff6ff" class="box"/><text x="725" y="165" class="n">API Gateway</text><text x="725" y="188" class="d">Entrada • Roteamento</text>
+<path d="M250 172H330 M530 172H620" class="e"/>
+<rect x="40" y="360" width="220" height="95" fill="#f8fafc" class="box"/><text x="150" y="398" class="n">Serviço Restaurantes</text><text x="150" y="422" class="d">Cardápio • Aceite</text>
+<rect x="320" y="360" width="220" height="95" fill="#f8fafc" class="box"/><text x="430" y="398" class="n">Serviço de Pedidos</text><text x="430" y="422" class="d">Criação • Estado • Fluxo</text>
+<rect x="600" y="360" width="220" height="95" fill="#f8fafc" class="box"/><text x="710" y="398" class="n">Serviço Pagamentos</text><text x="710" y="422" class="d">Autorização • Resultado</text>
+<rect x="880" y="360" width="220" height="95" fill="#f8fafc" class="box"/><text x="990" y="398" class="n">Serviço de Entregas</text><text x="990" y="422" class="d">Solicitação • Rastreamento</text>
+<rect x="1160" y="360" width="200" height="95" fill="#f8fafc" class="box"/><text x="1260" y="398" class="n">Notificações</text><text x="1260" y="422" class="d">Atualizações ao cliente</text>
+<path d="M725 215V285H150V360 M725 215V310H430V360 M725 215V330H710V360 M725 215V340H990V360 M725 215V350H1260V360" class="e"/>
+<path d="M260 407H320 M540 407H600 M540 430H880 M540 445H1260V455" class="e"/>
+<rect x="40" y="650" width="220" height="95" fill="#f0fdf4" class="box"/><text x="150" y="688" class="n">Cache</text><text x="150" y="712" class="d">Catálogo temporário</text>
+<rect x="350" y="650" width="250" height="95" fill="#f0fdf4" class="box"/><text x="475" y="688" class="n">Banco de Pedidos</text><text x="475" y="712" class="d">Pedidos • Itens • Estados</text>
+<rect x="700" y="650" width="230" height="95" fill="#f0fdf4" class="box"/><text x="815" y="688" class="n">Réplica do Banco</text><text x="815" y="712" class="d">Cópia / disponibilidade</text>
+<path d="M150 455V650 M430 455V590H475V650 M600 697H700" class="e"/>
+<rect x="1010" y="625" width="350" height="135" fill="#faf5ff" class="box"/><text x="1185" y="660" class="n">Infraestrutura e resiliência</text><text x="1035" y="690" class="d" text-anchor="start">• Load Balancer: distribui requisições</text><text x="1035" y="715" class="d" text-anchor="start">• Cache: reduz leituras repetidas</text><text x="1035" y="740" class="d" text-anchor="start">• Réplica: apoia disponibilidade</text>
+<text x="700" y="830" class="sub" text-anchor="middle">Modelo simplificado para fins acadêmicos; não representa arquitetura interna confirmada de empresa.</text>
+</g></svg>
