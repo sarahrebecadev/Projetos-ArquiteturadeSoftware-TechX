@@ -1,13 +1,30 @@
-# Projetos – Arquitetura de Software | TechX
+# Projetos — Arquitetura de Software | TechX
 
-Repositório destinado às atividades da disciplina de Arquitetura de Software.
+Repositório destinado à organização das atividades desenvolvidas na disciplina de **Arquitetura de Software**. Cada atividade será registrada em uma pasta própria, identificada por sprint, reunindo documentação e artefatos correspondentes.
 
-## Atividade: Diagrama de Componentes UML
+## Sprints
 
-Modelagem conceitual do fluxo de realização de pedidos em um aplicativo de delivery (cenário didático inspirado no iFood).
+### [Sprint 1 — Diagrama de Componentes UML](./Sprint%201/README.md)
 
-- [Documentação e explicação do projeto](./Diagrama-de-Componentes-iFood/README.md)
-- [Diagrama UML em SVG](./Diagrama-de-Componentes-iFood/docs/diagrama-componentes.svg)
-- [Arquivo editável no diagrams.net](./Diagrama-de-Componentes-iFood/docs/diagrama-componentes.drawio)
+Introdução à modelagem arquitetural. A atividade utiliza um cenário conceitual de delivery para identificar componentes, responsabilidades, interfaces, dependências e elementos de infraestrutura.
 
-> Observação: a arquitetura é hipotética e didática. Ela não representa nem afirma descrever a arquitetura interna real do iFood.
+**Arquivos da Sprint 1:**
+- [Documentação e explicação da atividade](./Sprint%201/README.md)
+- [Diagrama UML (SVG)](./Sprint%201/docs/diagrama-componentes.svg)
+- [Arquivo editável no Draw.io](./Sprint%201/docs/diagrama-componentes.drawio)
+
+## Organização do repositório
+
+```text
+Projetos-ArquiteturadeSoftware-TechX/
+├── Sprint 1/
+│   ├── README.md
+│   └── docs/
+│       ├── diagrama-componentes.drawio
+│       └── diagrama-componentes.svg
+├── Sprint 2/
+│   └── (a adicionar)
+└── README.md
+```
+
+As próximas atividades serão incorporadas seguindo o mesmo padrão de organização, mantendo o histórico e a documentação de cada sprint.
