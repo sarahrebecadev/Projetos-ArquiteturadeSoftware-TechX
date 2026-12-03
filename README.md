@@ -15,12 +15,24 @@ Introdução à modelagem arquitetural. A atividade utiliza um cenário conceitu
 
 ### [Sprint 2 — Estudo de Caso: Escolhas Arquiteturais](./Sprint%202/README.md)
 
-Análise de três cenários fictícios: e-commerce, aplicativo bancário e jogo multiplayer. Inclui justificativas, trade-offs e diagrama conceitual bônus.
+Análise de três cenários fictícios: e-commerce, aplicativo bancário e jogo multiplayer. Inclui justificativas, trade-offs e diagrama conceitual.
 
 **Arquivos da Sprint 2:**
 - [Estudo de caso](./Sprint%202/README.md)
 - [Diagrama de arquitetura (SVG)](./Sprint%202/diagramas/arquitetura-jogo-multiplayer.svg)
 - [Diagrama editável no Draw.io](./Sprint%202/diagramas/arquitetura-jogo-multiplayer.drawio)
+
+### [Sprint 3 — Refinamento e Defesa Arquitetural](./Sprint%203/README.md)
+
+Complemento da Sprint 2: requisitos não funcionais, ISO/IEC 25010, três ADRs, diagrama C4 e roteiro de apresentação.
+
+**Arquivos da Sprint 3:**
+- [Documentação da sprint](./Sprint%203/README.md)
+- [ADR 001 — E-commerce](./Sprint%203/adr/adr-001-ecommerce.md)
+- [ADR 002 — Aplicativo bancário](./Sprint%203/adr/adr-002-bancario.md)
+- [ADR 003 — Jogo multiplayer](./Sprint%203/adr/adr-003-jogo-multiplayer.md)
+- [Apresentação](./Sprint%203/apresentacao/apresentacao-sprint-3.md)
+- [Diagrama C4 — E-commerce](./Sprint%203/diagramas/c4-ecommerce.mmd)
 
 ## Organização do repositório
 
@@ -38,6 +50,16 @@ Projetos-ArquiteturadeSoftware-TechX/
 │   └── diagramas/
 │       ├── arquitetura-jogo-multiplayer.svg
 │       └── arquitetura-jogo-multiplayer.drawio
+├── Sprint 3/
+│   ├── README.md
+│   ├── adr/
+│   │   ├── adr-001-ecommerce.md
+│   │   ├── adr-002-bancario.md
+│   │   └── adr-003-jogo-multiplayer.md
+│   ├── apresentacao/
+│   │   └── apresentacao-sprint-3.md
+│   └── diagramas/
+│       └── c4-ecommerce.mmd
 └── README.md
 ```
 
