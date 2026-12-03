@@ -32,7 +32,7 @@ Complemento da Sprint 2: requisitos não funcionais, ISO/IEC 25010, três ADRs, 
 - [ADR 002 — Aplicativo bancário](./Sprint%203/adr/adr-002-bancario.md)
 - [ADR 003 — Jogo multiplayer](./Sprint%203/adr/adr-003-jogo-multiplayer.md)
 - [Apresentação](./Sprint%203/apresentacao/apresentacao-sprint-3.md)
-- [Diagrama C4 — E-commerce](./Sprint%203/diagramas/c4-ecommerce.mmd)
+- [Diagrama C4 — E-commerce](./Sprint%203/diagramas/c4-ecommerce.md)
 
 ## Organização do repositório
 
@@ -59,7 +59,7 @@ Projetos-ArquiteturadeSoftware-TechX/
 │   ├── apresentacao/
 │   │   └── apresentacao-sprint-3.md
 │   └── diagramas/
-│       └── c4-ecommerce.mmd
+│       └── c4-ecommerce.md
 └── README.md
 ```
 
