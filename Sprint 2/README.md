@@ -83,7 +83,7 @@ Não existe uma solução universal. Orçamento, experiência da equipe, prazo d
 ## 8. Artefatos da entrega
 
 - **Estudo de caso:** este README.
-- **Apresentação oral:** [slides em PDF](./slides/apresentacao.pdf).
+- **Apresentação oral:** arquivo PDF gerado e disponibilizado junto a esta entrega. Para mantê-lo no repositório, salve-o em `Sprint 2/slides/apresentacao.pdf`.
 - **Bônus — diagrama de alto nível:** [diagrama do jogo multiplayer (SVG)](./diagramas/arquitetura-jogo-multiplayer.svg) e [arquivo editável Draw.io](./diagramas/arquitetura-jogo-multiplayer.drawio).
 
 ## 9. Pergunta para reflexão
