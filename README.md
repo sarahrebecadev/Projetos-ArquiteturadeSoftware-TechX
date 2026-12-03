@@ -23,7 +23,12 @@ Projetos-ArquiteturadeSoftware-TechX/
 │       ├── diagrama-componentes.drawio
 │       └── diagrama-componentes.svg
 ├── Sprint 2/
-│   └── (a adicionar)
+│   ├── README.md
+│   ├── slides/
+│   │   └── apresentacao.pdf
+│   └── diagramas/
+│       ├── arquitetura-jogo-multiplayer.svg
+│       └── arquitetura-jogo-multiplayer.drawio
 └── README.md
 ```
 
