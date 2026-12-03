@@ -1,6 +1,6 @@
 # Sprint 3 — Defesa Arquitetural
 
-Roteiro de apresentação oral. Slides objetivos, sem imagens decorativas. Inserir o diagrama C4 do arquivo ../diagramas/c4-ecommerce.mmd no slide 6.
+Roteiro de apresentação oral. Slides objetivos, sem imagens decorativas. Inserir o diagrama C4 do arquivo ../diagramas/c4-ecommerce.md no slide 6.
 
 ---
 
