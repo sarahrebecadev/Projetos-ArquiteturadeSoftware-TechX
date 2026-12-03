@@ -13,6 +13,15 @@ Introdução à modelagem arquitetural. A atividade utiliza um cenário conceitu
 - [Diagrama UML (SVG)](./Sprint%201/docs/diagrama-componentes.svg)
 - [Arquivo editável no Draw.io](./Sprint%201/docs/diagrama-componentes.drawio)
 
+### [Sprint 2 — Estudo de Caso: Escolhas Arquiteturais](./Sprint%202/README.md)
+
+Análise de três cenários fictícios: e-commerce, aplicativo bancário e jogo multiplayer. Inclui justificativas, trade-offs e diagrama conceitual bônus.
+
+**Arquivos da Sprint 2:**
+- [Estudo de caso](./Sprint%202/README.md)
+- [Diagrama de arquitetura (SVG)](./Sprint%202/diagramas/arquitetura-jogo-multiplayer.svg)
+- [Diagrama editável no Draw.io](./Sprint%202/diagramas/arquitetura-jogo-multiplayer.drawio)
+
 ## Organização do repositório
 
 ```text
